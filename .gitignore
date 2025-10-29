@@ -1,0 +1,15 @@
+# gitignore for bootc project
+*.log
+*.tmp
+.DS_Store
+*.swp
+*~
+
+# Build artifacts
+*.tar
+*.iso
+*.qcow2
+*.raw
+
+# Container runtime
+.container-*
