@@ -3,6 +3,9 @@
 
 set -e
 
+# Check if podman is installed
+command -v podman >/dev/null 2>&1 || { echo 'Error: podman is required but not installed. Aborting.' >&2; exit 1; }
+
 IMAGE_NAME="testpilot"
 IMAGE_TAG="latest"
 REGISTRY="${REGISTRY:-localhost}"
