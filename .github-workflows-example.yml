@@ -1,0 +1,27 @@
+# Example GitHub Actions workflow for building bootc images
+# Uncomment and customize as needed
+
+# name: Build testpilot bootc image
+# 
+# on:
+#   push:
+#     branches: [ main ]
+#   pull_request:
+#     branches: [ main ]
+# 
+# jobs:
+#   build:
+#     runs-on: ubuntu-latest
+#     steps:
+#       - uses: actions/checkout@v3
+#       
+#       - name: Build image
+#         run: |
+#           podman build -t testpilot:${{ github.sha }} .
+#       
+#       - name: Push to registry
+#         if: github.event_name == 'push'
+#         run: |
+#           echo ${{ secrets.REGISTRY_PASSWORD }} | podman login ghcr.io -u ${{ github.actor }} --password-stdin
+#           podman tag testpilot:${{ github.sha }} ghcr.io/${{ github.repository }}:latest
+#           podman push ghcr.io/${{ github.repository }}:latest

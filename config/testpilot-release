@@ -1,0 +1,6 @@
+# testpilot system info
+# This file can be sourced by scripts to identify the custom OS
+
+TESTPILOT_VERSION="1.0.0"
+TESTPILOT_NAME="testpilot"
+TESTPILOT_DESCRIPTION="Custom bootable container operating system"
